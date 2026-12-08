@@ -42,7 +42,7 @@ print("Best route:", best + [best[0]])
 print("Shortest distance:", round(best_cost, 2))
 
 
-OUTPUT:
+#OUTPUT:
 
-Best route: [1, 4, 3, 2, 0, 1]
-Shortest distance: 20.45
+#Best route: [1, 4, 3, 2, 0, 1]
+#Shortest distance: 20.45
