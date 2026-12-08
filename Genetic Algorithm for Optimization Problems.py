@@ -27,7 +27,7 @@ print("Minimum value:", best[0]**2 + best[1]**2)
 
 
 
-OUTPUT:
+#OUTPUT:
 
-Best solution: [-0.0006973563790942487, -6.78022962363762e-05]
-Minimum value: 4.909030708383669e-07
+#Best solution: [-0.0006973563790942487, -6.78022962363762e-05]
+#Minimum value: 4.909030708383669e-07
