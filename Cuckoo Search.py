@@ -29,6 +29,6 @@ print("Best solution:", best)
 print("Minimum value:", fitness(best))
 
 
-OUTPUT:
-Best solution: [-0.08872069115631795, -0.4798891008583475]
-Minimum value: 0.23816491016188798
+#OUTPUT:
+#Best solution: [-0.08872069115631795, -0.4798891008583475]
+#Minimum value: 0.23816491016188798
